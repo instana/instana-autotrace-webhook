@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.329.2
+
+
 ## 1.329.1
 
 - Update the instana Gem to 2.11.1
